@@ -7,6 +7,9 @@ from langgraph.types import Command
 
 from agent import build_graph, to_markdown   # reuse the same graph and brief formatter
 
+for key in ["GOOGLE_API_KEY", "ADZUNA_APP_ID", "ADZUNA_APP_KEY", "MODEL"]:
+    if key in st.secrets:
+        os.environ[key] = str(st.secrets[key])
 st.set_page_config(page_title="Talent Market Scout", page_icon="🔎")
 st.title("🔎 Talent Market Scout Agent")
 st.caption("Enter a hiring request. If it is vague, the agent pauses and asks you questions.")
