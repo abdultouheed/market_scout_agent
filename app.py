@@ -1,7 +1,7 @@
 """Minimal web UI for the Talent Market Scout agent.  Run:  streamlit run app.py"""
 import json
 import uuid
-
+import os
 import streamlit as st
 from langgraph.types import Command
 
