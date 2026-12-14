@@ -1,0 +1,140 @@
+{
+  "summary": "The talent market for engineers in Bangalore shows steady activity with 33 relevant postings and moderate posting velocity. Only 15 percent of listings disclose salaries, indicating that compensation discussions typically happen later in the hiring process.",
+  "insights": [
+    {
+      "finding": "There are 33 relevant job postings currently available for engineers in the Bangalore market.",
+      "postings_behind": 33,
+      "confidence": "High"
+    },
+    {
+      "finding": "Salary information is disclosed in only 5 of the analyzed job postings.",
+      "postings_behind": 5,
+      "confidence": "Low"
+    },
+    {
+      "finding": "Software Engineering is the most frequently requested skill, appearing in 10 postings.",
+      "postings_behind": 10,
+      "confidence": "Medium"
+    },
+    {
+      "finding": "Artificial Intelligence and Software Development are tied as secondary top skills, each appearing in 4 postings.",
+      "postings_behind": 4,
+      "confidence": "Low"
+    },
+    {
+      "finding": "Coding, Full Stack Development, and Java are each featured across 3 postings.",
+      "postings_behind": 3,
+      "confidence": "Low"
+    }
+  ],
+  "recommendations": {
+    "job_title": "Engineer",
+    "salary_band": "INR 562,500 - 1,725,000 annual",
+    "top_skills": [
+      "Software Engineering",
+      "Software Development",
+      "Artificial Intelligence",
+      "Coding",
+      "Full Stack Development"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Active posting volume combined with diverse employer demand creates a competitive hiring landscape.",
+  "stats": {
+    "relevant_postings": 33,
+    "median_posting_age_days": 15,
+    "posted_last_14_days": 16,
+    "top_employers": [
+      [
+        "Trigent Software Private Limited",
+        2
+      ],
+      [
+        "Epsilon",
+        2
+      ],
+      [
+        "Elsevier",
+        1
+      ],
+      [
+        "TE Connectivity",
+        1
+      ],
+      [
+        "Smiths Detection",
+        1
+      ]
+    ],
+    "salary_disclosed_postings": 5,
+    "salary_disclosed_share_pct": 15,
+    "currency": "INR",
+    "pay_period": "annual",
+    "top_skills": [
+      [
+        "Software Engineering",
+        10
+      ],
+      [
+        "Software Development",
+        4
+      ],
+      [
+        "Artificial Intelligence",
+        4
+      ],
+      [
+        "Coding",
+        3
+      ],
+      [
+        "Full Stack Development",
+        3
+      ],
+      [
+        "Java",
+        3
+      ],
+      [
+        "Problem Solving",
+        2
+      ],
+      [
+        "Agile Methodology",
+        2
+      ],
+      [
+        "Automation",
+        2
+      ],
+      [
+        "Kubernetes",
+        2
+      ]
+    ],
+    "salary_median": 1250000,
+    "salary_p25": 562500,
+    "salary_p75": 1725000
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What specific type of engineering role are you looking for, such as Software, Mechanical, or Civil?",
+      "Are there any specific seniority levels or industries you would like to target in Bangalore?"
+    ],
+    "answers_given": [
+      "Software",
+      "Entry-level"
+    ],
+    "postings_analysed": 33,
+    "assumptions": [
+      "Targeting entry-level software engineering positions in Bangalore based on user responses."
+    ],
+    "log": [
+      "Search plan: ['Software Engineer', 'Junior Software Developer', 'Entry Level Software Engineer'] in Bangalore (in)",
+      "Fetch attempt 1: 57 raw postings, 28 unique relevant in total.",
+      "Too few postings (28); broadening search (retry 1/2).",
+      "Fetch attempt 2: 62 raw postings, 33 unique relevant in total.",
+      "Skills were extracted for 27 of 33 postings; skill counts may be undercounted."
+    ]
+  }
+}

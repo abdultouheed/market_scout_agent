@@ -1,0 +1,131 @@
+{
+  "summary": "The entry-level on-site Data Analyst market in Bangalore shows steady activity with 40 relevant postings and a high percentage of recent listings. Prominent employers like Eurofins GSC IT DC and Target are actively hiring, though salary transparency remains very low at only 8 percent.",
+  "insights": [
+    {
+      "finding": "There are 40 relevant postings for entry-level, on-site Data Analyst roles in Bangalore.",
+      "postings_behind": 40,
+      "confidence": "High"
+    },
+    {
+      "finding": "Market activity is fresh, with 28 postings published in the last 14 days and a median posting age of 10 days.",
+      "postings_behind": 28,
+      "confidence": "Medium"
+    },
+    {
+      "finding": "Salary transparency is very low, with only 3 postings disclosing salary information.",
+      "postings_behind": 3,
+      "confidence": "Low"
+    },
+    {
+      "finding": "SQL is the most demanded technical skill, appearing in 3 job postings.",
+      "postings_behind": 3,
+      "confidence": "Low"
+    },
+    {
+      "finding": "Power BI is another critical tool, featured in 2 job postings.",
+      "postings_behind": 2,
+      "confidence": "Low"
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "Not disclosed (Insufficent data from 3 disclosed postings)",
+    "top_skills": [
+      "SQL",
+      "Power Bi",
+      "DAX",
+      "Power Query",
+      "Python"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Moderate posting volume across multiple active employers indicates steady competition for entry-level talent.",
+  "stats": {
+    "relevant_postings": 40,
+    "median_posting_age_days": 10.0,
+    "posted_last_14_days": 28,
+    "top_employers": [
+      [
+        "Eurofins GSC IT DC",
+        3
+      ],
+      [
+        "Smiths Detection",
+        2
+      ],
+      [
+        "Target",
+        2
+      ],
+      [
+        "Zimmer Biomet",
+        2
+      ],
+      [
+        "Euromonitor",
+        2
+      ]
+    ],
+    "salary_disclosed_postings": 3,
+    "salary_disclosed_share_pct": 8,
+    "currency": "INR",
+    "pay_period": "annual",
+    "top_skills": [
+      [
+        "SQL",
+        3
+      ],
+      [
+        "Power Bi",
+        2
+      ],
+      [
+        "DAX",
+        1
+      ],
+      [
+        "Power Query",
+        1
+      ],
+      [
+        "SAS",
+        1
+      ],
+      [
+        "Python",
+        1
+      ],
+      [
+        "Pl/Sql",
+        1
+      ],
+      [
+        "Pyspark",
+        1
+      ],
+      [
+        "SAP",
+        1
+      ],
+      [
+        "Databricks",
+        1
+      ]
+    ]
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers_given": [],
+    "postings_analysed": 40,
+    "assumptions": [
+      "Location is Bangalore, India",
+      "Focus on entry-level positions based on user request",
+      "On-site preference assumed within the Bangalore area"
+    ],
+    "log": [
+      "Search plan: ['Data Analyst', 'Junior Data Analyst', 'Entry Level Data Analyst', 'Data Analytics Associate'] in Bangalore (in)",
+      "Fetch attempt 1: 60 raw postings, 40 unique relevant in total.",
+      "Skills were extracted for 5 of 40 postings; skill counts may be undercounted."
+    ]
+  }
+}
