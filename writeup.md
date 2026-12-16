@@ -12,7 +12,7 @@ The goal is to turn a basic hiring-market query into a structured report that ca
 
 Understanding the talent market for a particular role can require reviewing many job advertisements from different employers. Manually comparing these postings takes time, and important information—such as frequently requested skills, salary ranges and hiring activity—may be spread across many descriptions.
 
-Talent Market Scout automates part of this research process by collecting relevant job postings and summarising patterns from the retrieved data.
+Talent Market Scout Agent automates part of this research process by collecting relevant job postings and summarizing patterns from the retrieved data.
 
 ## 3. Objectives
 
