@@ -228,7 +228,3 @@ The CLI asks clarification questions in the terminal if the graph pauses.
 - Add charts for salary ranges, skill demand and posting trends.
 - Add export options such as PDF and CSV.
 - Add automated tests and stronger validation for API and LLM responses.
-
-## License
-
-Add a license file before distributing this project publicly. Until then, no open-source license is specified.
