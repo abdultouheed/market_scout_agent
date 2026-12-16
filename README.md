@@ -46,7 +46,6 @@ market_scout_agent/
 └── writeup.md            # Detailed project explanation
 ```
 
-> **Important:** The Streamlit code imports `build_graph` and `to_markdown` from `agent.py`. Make sure the file is named `agent.py` (not `agetn.py`) and is in the same project directory as `app.py`.
 
 ## How the workflow works
 
